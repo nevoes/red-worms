@@ -382,7 +382,7 @@ fieldset{border:0;padding:0;margin:0 0 18px}
 .kit-hero{display:grid;grid-template-columns:1fr 1fr;gap:48px;align-items:center}
 .kit-hero img{width:100%;border-radius:18px;box-shadow:0 18px 40px rgba(0,0,0,.35)}
 .kit-sub{color:var(--paper);font-size:1.8rem;margin:64px 0 22px}
-.kit-items{display:grid;grid-template-columns:repeat(5,1fr);gap:16px}
+.kit-items{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
 .kit-items article{background:#fff;color:var(--ink);border-radius:16px;overflow:hidden;display:flex;flex-direction:column}
 .kit-items img{width:100%;aspect-ratio:4/3;object-fit:cover;background:#fff}
 .kit-items h4{margin:14px 16px 4px;font-size:1.15rem}
